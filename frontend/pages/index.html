@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,78 +31,24 @@
       },
     };
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
   <link rel="stylesheet" href="../css/replate-shared.css">
   <link rel="stylesheet" href="../css/landing-story.css">
 </head>
+
 <body class="bg-warm-cream text-forest-green font-body antialiased overflow-x-hidden">
 
-  <!-- Scroll-Driven Articulated Character Layer -->
-  <div class="story-character-stage" aria-hidden="true">
-    <div id="story-character-actor" class="story-character-actor">
-      <svg viewBox="0 0 120 165" class="w-full h-full overflow-visible" xmlns="http://www.w3.org/2000/svg">
-        <!-- Ground shadow -->
-        <ellipse cx="60" cy="158" rx="26" ry="5" fill="rgba(33,75,56,0.18)" />
-
-        <!-- Left Leg (Electric Blue Pants + White Sneaker) -->
-        <g id="char-leg-left" style="transform-origin: 48px 104px;">
-          <path d="M40 102 L36 144 L49 145 L53 102 Z" fill="#3567D6" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M32 144 Q42 141 51 145 L51 154 Q40 156 30 153 Q27 148 32 144 Z" fill="#FFFFFF" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-        </g>
-
-        <!-- Right Leg (Electric Blue Pants + White Sneaker) -->
-        <g id="char-leg-right" style="transform-origin: 68px 104px;">
-          <path d="M62 102 L66 144 L79 145 L75 102 Z" fill="#3567D6" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M65 144 Q76 141 86 145 L87 154 Q75 156 64 153 Z" fill="#FFFFFF" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-        </g>
-
-        <!-- Left Arm -->
-        <g id="char-arm-left" style="transform-origin: 36px 66px;">
-          <path d="M38 62 L24 84 L32 88 L43 70 Z" fill="#E3FF78" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M24 84 L18 100" stroke="#A66B46" stroke-width="8" stroke-linecap="round"/>
-          <path d="M24 84 L18 100" stroke="#182B22" stroke-width="11" stroke-linecap="round" opacity="0"/>
-          <circle cx="18" cy="102" r="5.5" fill="#A66B46" stroke="#182B22" stroke-width="2.5"/>
-        </g>
-
-        <!-- Torso (Green Shirt matching reference) -->
-        <path d="M38 58 Q60 54 80 58 L77 104 Q59 107 40 104 Z" fill="#E3FF78" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-        <!-- Shirt neckline -->
-        <path d="M51 57 Q59 64 67 57" fill="none" stroke="#182B22" stroke-width="2.5" stroke-linecap="round"/>
-
-        <!-- Head & Curly Hair -->
-        <g id="char-head" style="transform-origin: 59px 54px;">
-          <!-- Neck -->
-          <rect x="53" y="47" width="12" height="12" rx="4" fill="#A66B46" stroke="#182B22" stroke-width="2.5"/>
-          <!-- Curly hair back -->
-          <path d="M38 30 C34 18, 45 8, 59 10 C73 8, 84 18, 80 30 C84 36, 78 44, 72 42 L46 42 C40 44, 34 36, 38 30 Z" fill="#182B22"/>
-          <!-- Face -->
-          <ellipse cx="59" cy="34" rx="15" ry="16" fill="#A66B46" stroke="#182B22" stroke-width="3"/>
-          <!-- Hair curls top -->
-          <path d="M43 24 C47 16, 56 15, 62 18 C68 15, 75 19, 75 26 C69 22, 52 22, 43 24 Z" fill="#182B22"/>
-          <!-- Eyes & Smile -->
-          <circle cx="53" cy="33" r="2.2" fill="#182B22"/>
-          <circle cx="65" cy="33" r="2.2" fill="#182B22"/>
-          <path d="M54 40 Q59 44 65 40" fill="none" stroke="#182B22" stroke-width="2.4" stroke-linecap="round"/>
-        </g>
-
-        <!-- Right Arm + Articulated Forearm for Hand-to-Mouth Eating -->
-        <g id="char-arm-right" style="transform-origin: 78px 66px;">
-          <path d="M77 60 L92 78 L84 85 L73 70 Z" fill="#E3FF78" stroke="#182B22" stroke-width="3" stroke-linejoin="round"/>
-          <g id="char-forearm-right" style="transform-origin: 88px 81px;">
-            <path d="M88 81 L96 98" stroke="#182B22" stroke-width="11" stroke-linecap="round"/>
-            <path d="M88 81 L96 98" stroke="#A66B46" stroke-width="6.5" stroke-linecap="round"/>
-            <circle cx="97" cy="100" r="5.5" fill="#A66B46" stroke="#182B22" stroke-width="2.5"/>
-          </g>
-        </g>
-      </svg>
-    </div>
-  </div>
 
   <!-- =========================================================
        HERO SECTION (Integrated from replate_hero_433550.png)
        ========================================================= -->
   <div class="landing-hero">
+    <img src="../assets/images/hero-figma-bg.png" alt="" class="landing-hero__bg" aria-hidden="true">
+    <div class="landing-hero__scrim" aria-hidden="true"></div>
     <header class="landing-hero__header">
       <div class="landing-hero__header-inner">
         <a href="index.html" class="landing-hero__logo">replate</a>
@@ -145,339 +92,205 @@
   </div>
 
   <!-- =========================================================
-       SCENE 1 & 2: 01 / FOLLOW THE FOOD — STILL GOOD. JUST WAITING.
+       HOW REPLATE WORKS (3 Clear Steps)
        ========================================================= -->
-  <section id="story-section-1" class="replate-grid-paper pt-16 sm:pt-24 relative">
-    <div class="max-w-6xl mx-auto px-4 sm:px-8 pb-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-      <div class="md:col-span-7">
-        <p class="font-label text-xs font-extrabold uppercase tracking-wider text-electric-blue mb-2">01 / FOLLOW THE FOOD</p>
-        <h2 class="font-display text-4xl sm:text-5xl text-forest-green uppercase leading-[1.02]">
-          STILL GOOD.<br>JUST WAITING.
+  <section id="how-it-works" class="bg-warm-cream py-16 sm:py-24 px-4 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <p class="font-label text-xs font-extrabold uppercase tracking-wider text-[#2e5ce0] mb-3">04 / HOW REPLATE WORKS</p>
+        <h2 class="font-display text-4xl sm:text-6xl text-[#2e5ce0] uppercase leading-[1.02]">
+          GOOD FOOD.<br>THREE EASY STEPS.
         </h2>
-        <p class="mt-4 font-body text-base text-forest-green/85 max-w-md leading-relaxed">
-          Perfectly good surplus from nearby food partners.<br>
-          A second chance to land on someone's table.
-        </p>
-        <div class="mt-6">
-          <a href="explore.html" class="story-btn inline-flex items-center rounded-full bg-electric-blue text-white px-5 py-2.5 font-label text-xs font-bold uppercase tracking-wide">
-            01 / SOMEONE HUNGRY FINDS A SEAT
-          </a>
-        </div>
+        <div class="mx-auto mt-3 h-1.5 w-64 sm:w-96 rounded-full bg-[#e3ff78]"></div>
       </div>
 
-      <div class="md:col-span-5 flex justify-center md:justify-end">
-        <div class="relative">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTa9Hw1chgUIYD3KsZlQVEtEeQpJW9A42fjEC0JQSLLvLXlQBsf742rqgr9gX5WOgEPIMhaJpddKODHJxLFzK5P3mj99oyJEcYtbIhVTtGn6_9vdNh1pxBgEzRxuXegHnEJBWW01YjlqmncBYGjgU_6EViof5EuyizRh2TiAQNLHLa7BqdrgfxVYxKmAfuY_dphJbguVb8opaqiPDaz3pMaOCAiBJ9W3JehVuuhBwXd_nLYNU" alt="Surplus thali meal waiting for pickup" class="w-48 h-48 sm:w-56 sm:h-56 rounded-full object-cover border-4 border-forest-green shadow-md">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD25ftW2Rout0gwaZHZB7SD8mJcfCuiA1UCjek4HbQZf1VtfsJxsnJzDxxFwbjrvzwYMohFvRnRGh9gCqbTA27xdi3O5kJPnadDNK3nVOCB7iJkd2G5ryawHWM835oW0hQ0wLwknUoBk34Jhy27Mmi7tsX0-OINCwtWWl6wNa6zYM8znS4np7Zfyp6BBz7z_0XsATvFlLC3bn5sF98Svr51b2QPNIxjS2sUxT9BpcdjMKBMhf4prCs5PT8" alt="Surplus croissants" class="w-24 h-24 rounded-2xl object-cover border-2 border-forest-green absolute -bottom-4 -right-3 rotate-6 shadow-md">
-        </div>
-      </div>
-    </div>
-
-    <!-- Scalloped Food Table (Scene 2 Eating Anchor) -->
-    <div id="scene-2-food-anchor" class="story-table-scallop pt-10 pb-8 px-4 sm:px-8 relative">
-      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-        <div class="md:col-span-4 flex justify-center md:justify-start">
-          <div class="bg-[#FAF7EE] p-2.5 rounded-xl border-2 border-forest-green -rotate-3 shadow-md">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD25ftW2Rout0gwaZHZB7SD8mJcfCuiA1UCjek4HbQZf1VtfsJxsnJzDxxFwbjrvzwYMohFvRnRGh9gCqbTA27xdi3O5kJPnadDNK3nVOCB7iJkd2G5ryawHWM835oW0hQ0wLwknUoBk34Jhy27Mmi7tsX0-OINCwtWWl6wNa6zYM8znS4np7Zfyp6BBz7z_0XsATvFlLC3bn5sF98Svr51b2QPNIxjS2sUxT9BpcdjMKBMhf4prCs5PT8" alt="Butter croissants on parchment" class="w-44 h-32 rounded-lg object-cover">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto items-stretch">
+        <!-- 01: DISCOVER -->
+        <article class="rounded-[24px] bg-[#ff95bf] text-[#102b26] p-7 shadow-sm flex flex-col justify-between md:-rotate-2 transition-transform hover:rotate-0">
+          <div>
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full bg-white text-[#2e5ce0] font-bold text-xs">01</span>
+            <h3 class="mt-4 font-display text-2xl uppercase tracking-tight">DISCOVER</h3>
+            <div class="my-6 flex justify-center">
+              <img src="../assets/images/why/lovers-illus.svg" alt="Discover nearby surplus meals" class="w-36 h-28 object-contain">
+            </div>
           </div>
-        </div>
-        <div class="md:col-span-3 hidden md:block"></div>
-        <div class="md:col-span-5 flex justify-center md:justify-end">
-          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTa9Hw1chgUIYD3KsZlQVEtEeQpJW9A42fjEC0JQSLLvLXlQBsf742rqgr9gX5WOgEPIMhaJpddKODHJxLFzK5P3mj99oyJEcYtbIhVTtGn6_9vdNh1pxBgEzRxuXegHnEJBWW01YjlqmncBYGjgU_6EViof5EuyizRh2TiAQNLHLa7BqdrgfxVYxKmAfuY_dphJbguVb8opaqiPDaz3pMaOCAiBJ9W3JehVuuhBwXd_nLYNU" alt="Fresh thali plate" class="w-56 h-56 sm:w-64 sm:h-64 rounded-full object-cover border-4 border-[#FAF7EE] shadow-xl">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       SCENE 3: NEED, MET. & NOT WASTED. WORTH SOMETHING.
-       ========================================================= -->
-  <section class="replate-grid-paper py-16 sm:py-20 relative">
-    <!-- Dotted Path Guide -->
-    <svg class="hidden md:block absolute top-0 left-1/2 -translate-x-1/2 w-[780px] h-[440px] pointer-events-none" viewBox="0 0 780 440" aria-hidden="true">
-      <path class="story-dotted-path" d="M 280 12 C 360 70, 520 55, 600 115 C 670 165, 690 250, 620 310 C 560 360, 210 350, 120 420" />
-    </svg>
-
-    <div class="max-w-6xl mx-auto px-4 sm:px-8 relative z-10">
-      <!-- NEED, MET. -->
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-16">
-        <div class="md:col-span-6">
-          <p class="font-label text-xs font-extrabold uppercase tracking-wider text-electric-blue mb-2">A GOOD MEAL, NOT A FULL-PRICE BILL</p>
-          <h2 class="font-display text-4xl sm:text-5xl text-forest-green uppercase leading-[1.02]">
-            NEED,<br>MET.
-          </h2>
-          <p class="mt-4 font-body text-base text-forest-green/85 max-w-md leading-relaxed">
-            The student gets a satisfying meal at a student-friendly price. Food is enjoyed, not thrown away.
+          <p class="font-body text-sm font-medium leading-relaxed">
+            Find nearby surplus meals at 50–70% off.
           </p>
-        </div>
-
-        <div class="md:col-span-6 flex flex-col items-center md:items-start">
-          <div class="story-reveal story-card-interactive bg-lime-green border-2 border-forest-green rounded-2xl px-8 py-5 rotate-2 shadow-sm flex flex-col items-center">
-            <div class="w-12 h-12 rounded-full border-2 border-forest-green bg-white flex items-center justify-center font-display text-2xl text-forest-green">₹</div>
-          </div>
-          <p class="mt-3 font-headline font-bold text-sm text-forest-green">Full stomach.<br>On with the day.</p>
-        </div>
-      </div>
-
-      <!-- NOT WASTED. WORTH SOMETHING. -->
-      <div class="pt-6">
-        <p class="font-label text-xs font-extrabold uppercase tracking-wider text-electric-blue mb-2">03 / THE VALUE DOESN'T END WITH THE MEAL</p>
-        <h2 class="font-display text-3xl sm:text-5xl text-forest-green uppercase leading-[1.05]">
-          NOT WASTED.<br>WORTH SOMETHING.
-        </h2>
-        <p class="mt-3 font-body text-base text-forest-green/85 max-w-lg leading-relaxed">
-          A small payment becomes income for the food partner. Surplus food gets a better ending—and both sides gain.
-        </p>
-
-        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="story-reveal story-card-interactive rounded-2xl bg-lime-green border-2 border-forest-green p-6 sm:p-8" style="--reveal-delay: 0ms; --hover-tilt: -1deg;">
-            <p class="font-label text-[11px] font-extrabold uppercase tracking-wider text-forest-green/75 mb-2">FOR THE STUDENT / NEED FULFILLED</p>
-            <h3 class="font-headline font-extrabold text-2xl sm:text-3xl text-forest-green leading-tight">
-              A full plate.<br>A lighter bill.
-            </h3>
-            <p class="mt-3 font-body text-sm text-forest-green/90">Good food at 50–70% off.</p>
-          </div>
-
-          <div class="story-reveal story-card-interactive rounded-2xl bg-playful-pink border-2 border-forest-green p-6 sm:p-8" style="--reveal-delay: 120ms; --hover-tilt: 1deg;">
-            <p class="font-label text-[11px] font-extrabold uppercase tracking-wider text-forest-green/75 mb-2">FOR THE FOOD PARTNER / VALUE RECOVERED</p>
-            <h3 class="font-headline font-extrabold text-2xl sm:text-3xl text-forest-green leading-tight">
-              Less surplus.<br>More earned.
-            </h3>
-            <p class="mt-3 font-body text-sm text-forest-green/90">Turn good food into income, not waste.</p>
-          </div>
-        </div>
-
-        <p class="mt-5 font-label text-sm font-bold text-electric-blue">
-          A student fed. A food partner paid. Good food saved.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       SCENE 4A: 04 / HOW REPLATE WORKS — GOOD FOOD. THREE EASY STEPS.
-       ========================================================= -->
-  <section id="how-it-works" class="replate-grid-paper py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-8 text-center">
-      <p class="font-label text-xs font-extrabold uppercase tracking-wider text-forest-green/70 mb-2">04 / HOW REPLATE WORKS</p>
-      <h2 class="font-display text-3xl sm:text-5xl text-electric-blue uppercase leading-[1.05]">
-        GOOD FOOD.<br>THREE EASY STEPS.
-      </h2>
-
-      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-        <!-- Step 01: DISCOVER -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-playful-pink border-2 border-forest-green p-7 flex flex-col justify-between -rotate-1" style="--reveal-delay: 0ms; --hover-tilt: -2deg;">
-          <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">01</span>
-            <h3 class="mt-4 font-display text-2xl text-forest-green uppercase">DISCOVER</h3>
-          </div>
-          <div class="card-illus my-6 flex justify-center">
-            <div class="w-28 h-28 rounded-full bg-white/80 border-2 border-forest-green flex items-center justify-center">
-              <span class="material-symbols-outlined text-5xl text-electric-blue">search</span>
-            </div>
-          </div>
-          <p class="font-body text-sm font-medium text-forest-green">Find nearby surplus meals at 50–70% off.</p>
         </article>
 
-        <!-- Step 02: RESERVE -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-lavender-card border-2 border-forest-green p-7 flex flex-col justify-between rotate-1" style="--reveal-delay: 120ms; --hover-tilt: 1.5deg;">
+        <!-- 02: RESERVE -->
+        <article class="rounded-[24px] bg-[#c6acff] text-[#102b26] p-7 shadow-sm flex flex-col justify-between">
           <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">02</span>
-            <h3 class="mt-4 font-display text-2xl text-forest-green uppercase">RESERVE</h3>
-          </div>
-          <div class="card-illus my-6 flex justify-center">
-            <div class="w-28 h-28 rounded-full bg-white/80 border-2 border-forest-green flex items-center justify-center">
-              <span class="material-symbols-outlined text-5xl text-forest-green">confirmation_number</span>
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full bg-white text-[#2e5ce0] font-bold text-xs">02</span>
+            <h3 class="mt-4 font-display text-2xl uppercase tracking-tight">RESERVE</h3>
+            <div class="my-6 flex justify-center">
+              <img src="../assets/images/why/biz-illus.svg" alt="Reserve your portions" class="w-36 h-28 object-contain">
             </div>
           </div>
-          <p class="font-body text-sm font-medium text-forest-green">Choose your food and reserve it before it's gone.</p>
+          <p class="font-body text-sm font-medium leading-relaxed">
+            Choose your food and reserve it before it&rsquo;s gone.
+          </p>
         </article>
 
-        <!-- Step 03: COLLECT -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-electric-blue text-white border-2 border-forest-green p-7 flex flex-col justify-between -rotate-1" style="--reveal-delay: 240ms; --hover-tilt: -1.5deg;">
+        <!-- 03: COLLECT -->
+        <article class="rounded-[24px] bg-[#2e5ce0] text-white p-7 shadow-sm flex flex-col justify-between md:-rotate-1 transition-transform hover:rotate-0">
           <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">03</span>
-            <h3 class="mt-4 font-display text-2xl text-white uppercase">COLLECT</h3>
-          </div>
-          <div class="card-illus my-6 flex justify-center">
-            <div class="w-28 h-28 rounded-full bg-lime-green border-2 border-forest-green flex items-center justify-center">
-              <span class="material-symbols-outlined text-5xl text-forest-green">shopping_bag</span>
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full bg-white text-[#2e5ce0] font-bold text-xs">03</span>
+            <h3 class="mt-4 font-display text-2xl uppercase tracking-tight">COLLECT</h3>
+            <div class="my-6 flex justify-center">
+              <img src="../assets/images/why/planet-illus.svg" alt="Collect during pickup window" class="w-36 h-28 object-contain">
             </div>
           </div>
-          <p class="font-body text-sm font-medium text-white/95">Pick it up during the collection window and enjoy.</p>
+          <p class="font-body text-sm font-medium text-white/95 leading-relaxed">
+            Pick it up during the collection window and enjoy.
+          </p>
         </article>
       </div>
 
-      <div class="mt-10 flex flex-col items-center gap-2">
-        <a href="explore.html" class="story-btn rounded-full bg-electric-blue text-white border-2 border-forest-green px-7 py-3 font-label text-sm font-bold inline-flex items-center gap-2">
+      <div class="mt-12 text-center">
+        <a href="explore.html" class="inline-flex items-center gap-2 rounded-full bg-[#2e5ce0] text-white px-7 py-3 font-label text-sm font-bold hover:opacity-90 transition-opacity">
           <span>Explore Food</span>
-          <span>↗</span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <p class="font-body text-xs text-forest-green/75">Good for your budget. Better for the planet.</p>
+        <p class="mt-3 font-body text-xs text-forest-green/75">Good for your budget. Better for the planet.</p>
       </div>
     </div>
   </section>
 
-  <!-- =========================================================
-       SCENE 4B: WHY CHOOSE REPLATE? IT'S A WIN-WIN-WIN.
-       ========================================================= -->
-  <section id="why-replate" class="bg-lime-green border-y-2 border-forest-green py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-8">
-      <div class="text-center">
-        <h2 class="font-display text-3xl sm:text-5xl text-electric-blue uppercase leading-none">
-          WHY CHOOSE REPLATE?
+  <section id="why-replate" class="py-16 sm:py-20 px-4 sm:px-8 bg-[#FAF7EE] border-t-2 border-forest-green/15">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-12">
+        <p class="font-label text-xs font-extrabold uppercase tracking-wider text-electric-blue mb-2">WHY CHOOSE REPLATE</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-forest-green uppercase leading-[1.05]">
+          BUILT FOR EVERYONE AT THE TABLE
         </h2>
-        <p class="mt-2 font-display text-xl sm:text-2xl text-forest-green uppercase">IT'S A WIN-WIN-WIN.</p>
       </div>
 
-      <p class="mt-8 font-label text-[11px] font-extrabold uppercase tracking-wider text-forest-green/75">ONE GOOD IDEA. THREE GOOD OUTCOMES.</p>
-
-      <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Card 01: For food lovers -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-electric-blue text-white border-2 border-forest-green p-7 flex flex-col justify-between -rotate-1" style="--reveal-delay: 0ms; --hover-tilt: -1.5deg;">
-          <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">01</span>
-            <h3 class="mt-3 font-headline font-extrabold text-xl text-white">For food lovers</h3>
-            <div class="card-illus my-5 flex justify-center">
-              <div class="w-24 h-24 rounded-full bg-warm-cream border-2 border-forest-green flex items-center justify-center">
-                <span class="material-symbols-outlined text-4xl text-forest-green">restaurant</span>
-              </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- 01: For food lovers (23:7) -->
+        <article class="group relative overflow-hidden rounded-[30px] bg-[#2e5ce0] text-[#fbfcfb] p-7 min-h-[560px] flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl">
+          <img src="../assets/images/why/lovers-accent.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-12 -bottom-12 w-72 h-72 opacity-90">
+          <div class="relative z-10">
+            <span class="inline-flex items-center justify-center w-[60px] h-[36px] rounded-[18px] bg-white text-[#2e5ce0] font-bold text-[18px]">01</span>
+            <h3 class="mt-4 font-display text-[29px] leading-[36px] text-[#fbfcfb]">For food lovers</h3>
+            <div class="my-5 flex justify-center">
+              <img src="../assets/images/why/lovers-illus.svg" alt="Affordable surplus meal illustration" class="w-56 h-40 object-contain transition-transform duration-300 ease-out group-hover:scale-105">
             </div>
-            <ul class="space-y-1.5 font-body text-sm text-white/95">
-              <li>• Affordable meals.</li>
-              <li>• Nearby pickup.</li>
-              <li>• Easy reservations.</li>
+            <ul class="space-y-3 text-[18px] leading-[26px] text-[#f4f8f7]">
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#f4f8f7] shrink-0"></span><strong class="font-bold">Affordable meals.</strong></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#f4f8f7] shrink-0"></span><span>Nearby pickup.</span></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#f4f8f7] shrink-0"></span><span>Easy reservations.</span></li>
             </ul>
           </div>
-          <div class="mt-6">
-            <a href="explore.html" class="story-btn w-full rounded-full bg-forest-green text-white border-2 border-forest-green px-5 py-2.5 font-label text-xs font-bold inline-flex items-center justify-between">
-              <span>Find food near me</span>
-              <span>↗</span>
-            </a>
-          </div>
+          <a href="explore.html" class="relative z-10 mt-6 flex items-center justify-between h-[52px] px-6 rounded-[26px] bg-[#080909] text-white font-bold text-[17px] hover:opacity-90 transition-opacity">
+            <span>Find food near me</span>
+            <span aria-hidden="true" class="text-xl">↗</span>
+          </a>
         </article>
 
-        <!-- Card 02: For food businesses -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-playful-pink text-forest-green border-2 border-forest-green p-7 flex flex-col justify-between rotate-1" style="--reveal-delay: 120ms; --hover-tilt: 1.5deg;">
-          <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">02</span>
-            <h3 class="mt-3 font-headline font-extrabold text-xl text-forest-green">For food businesses</h3>
-            <div class="card-illus my-5 flex justify-center">
-              <div class="w-24 h-24 rounded-full bg-warm-cream border-2 border-forest-green flex items-center justify-center">
-                <span class="material-symbols-outlined text-4xl text-forest-green">storefront</span>
-              </div>
+        <!-- 02: For food businesses (23:8) -->
+        <article class="group relative overflow-hidden rounded-[30px] bg-[#ff95bf] text-[#102b26] p-7 min-h-[560px] flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl">
+          <img src="../assets/images/why/biz-accent.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-12 -bottom-12 w-72 h-72 opacity-90">
+          <div class="relative z-10">
+            <span class="inline-flex items-center justify-center w-[60px] h-[36px] rounded-[18px] bg-white text-[#2e5ce0] font-bold text-[18px]">02</span>
+            <h3 class="mt-4 font-display text-[29px] leading-[36px] text-[#102b26]">For food businesses</h3>
+            <div class="my-5 flex justify-center">
+              <img src="../assets/images/why/biz-illus.svg" alt="Food business and recovered value illustration" class="w-56 h-40 object-contain transition-transform duration-300 ease-out group-hover:scale-105">
             </div>
-            <ul class="space-y-1.5 font-body text-sm text-forest-green">
-              <li>• Recover value from surplus food.</li>
-              <li>• Reach more customers.</li>
-              <li>• Reduce unsold inventory.</li>
+            <ul class="space-y-3 text-[18px] leading-[26px] text-[#102b26]">
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#102b26] shrink-0"></span><strong class="font-bold">Recover value from surplus food.</strong></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#102b26] shrink-0"></span><span>Reach more customers.</span></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#102b26] shrink-0"></span><span>Reduce unsold inventory.</span></li>
             </ul>
           </div>
-          <div class="mt-6">
-            <a href="partner.html" class="story-btn w-full rounded-full bg-electric-blue text-white border-2 border-forest-green px-5 py-2.5 font-label text-xs font-bold inline-flex items-center justify-between">
-              <span>List surplus food</span>
-              <span>↗</span>
-            </a>
-          </div>
+          <a href="partner.html" class="relative z-10 mt-6 flex items-center justify-between h-[52px] px-6 rounded-[26px] bg-[#2e5ce0] text-white font-bold text-[17px] hover:opacity-90 transition-opacity">
+            <span>List surplus food</span>
+            <span aria-hidden="true" class="text-xl">↗</span>
+          </a>
         </article>
 
-        <!-- Card 03: For the planet -->
-        <article class="story-reveal story-card-interactive rounded-3xl bg-lavender-card text-forest-green border-2 border-forest-green p-7 flex flex-col justify-between -rotate-1" style="--reveal-delay: 240ms; --hover-tilt: -1.5deg;">
-          <div>
-            <span class="inline-flex items-center justify-center rounded-full bg-white border-2 border-forest-green px-3 py-0.5 font-label text-xs font-extrabold text-forest-green">03</span>
-            <h3 class="mt-3 font-headline font-extrabold text-xl text-forest-green">For the planet</h3>
-            <div class="card-illus my-5 flex justify-center">
-              <div class="w-24 h-24 rounded-full bg-warm-cream border-2 border-forest-green flex items-center justify-center">
-                <span class="material-symbols-outlined text-4xl text-forest-green">public</span>
-              </div>
+        <!-- 03: For the planet (23:9) -->
+        <article class="group relative overflow-hidden rounded-[30px] bg-[#c6acff] text-[#090808] p-7 min-h-[560px] flex flex-col justify-between transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl">
+          <img src="../assets/images/why/planet-accent.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-12 -bottom-12 w-72 h-72 opacity-90">
+          <div class="relative z-10">
+            <span class="inline-flex items-center justify-center w-[60px] h-[36px] rounded-[18px] bg-white text-[#2e5ce0] font-bold text-[18px]">03</span>
+            <h3 class="mt-4 font-display text-[29px] leading-[36px] text-[#090808]">For the planet</h3>
+            <div class="my-5 flex justify-center">
+              <img src="../assets/images/why/planet-illus.svg" alt="Planet and growing resources illustration" class="w-56 h-40 object-contain transition-transform duration-300 ease-out group-hover:scale-105">
             </div>
-            <ul class="space-y-1.5 font-body text-sm text-forest-green">
-              <li>• Less edible food wasted.</li>
-              <li>• Better use of available resources.</li>
-              <li>• More responsible consumption.</li>
+            <ul class="space-y-3 text-[18px] leading-[26px] text-[#060606]">
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#060606] shrink-0"></span><span>Less edible food wasted.</span></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#060606] shrink-0"></span><span>Better use of available resources.</span></li>
+              <li class="flex items-center gap-3"><span class="w-3.5 h-[3px] bg-[#060606] shrink-0"></span><span>More responsible consumption.</span></li>
             </ul>
           </div>
-          <div class="mt-6">
-            <a href="explore.html" class="story-btn w-full rounded-full bg-white text-forest-green border-2 border-forest-green px-5 py-2.5 font-label text-xs font-bold inline-flex items-center justify-between">
-              <span>Explore saved meals</span>
-              <span>↗</span>
-            </a>
+          <div class="relative z-10 mt-6 h-[52px] flex items-center text-sm font-bold uppercase tracking-wider text-[#090808]/75">
+            Every meal saved counts
           </div>
         </article>
       </div>
-
-      <p class="mt-8 font-label text-xs font-extrabold uppercase tracking-wider text-forest-green">
-        GOOD FOR YOU. GOOD FOR BUSINESS. BETTER FOR THE PLANET.
-      </p>
     </div>
   </section>
 
   <!-- =========================================================
-       SCENE 4C: FOR RESTAURANTS & FOOD PARTNERS
+       VENDOR INVITATION (Figma 35:87–35:94)
        ========================================================= -->
-  <section class="bg-electric-blue text-white py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-8">
-      <p class="font-display text-2xl sm:text-4xl uppercase tracking-tight text-white text-center mb-12">
-        FOR RESTAURANTS &amp; FOOD PARTNERS
-      </p>
+  <section id="vendor-invitation" class="py-16 sm:py-24 px-4 sm:px-8 bg-[#2e5ce0] text-white">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7">
+        <p class="font-label text-xs sm:text-sm font-bold uppercase tracking-wider text-[#deff7a] mb-4">
+          FOR RESTAURANTS &amp; FOOD PARTNERS
+        </p>
+        <h2 class="font-display text-4xl sm:text-6xl text-white uppercase leading-[1.04]">
+          GOT EXTRA FOOD?<br>GIVE IT ANOTHER PLATE.
+        </h2>
+        <p class="mt-5 font-body text-lg sm:text-xl text-white/95 max-w-xl leading-relaxed">
+          Turn unsold food into opportunities. Join RePlate and connect with customers looking for affordable meals.
+        </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
-        <div class="md:col-span-7">
-          <h2 class="font-display text-3xl sm:text-5xl uppercase leading-[1.05]">
-            GOT EXTRA FOOD?<br>GIVE IT ANOTHER PLATE.
-          </h2>
-          <p class="mt-4 font-body text-base text-white/90 max-w-lg leading-relaxed">
-            Turn unsold food into opportunities. Join RePlate and connect with customers looking for affordable meals.
-          </p>
-          <div class="mt-6">
-            <a href="partner.html" class="story-btn rounded-full bg-lime-green text-forest-green border-2 border-forest-green px-6 py-3 font-label text-sm font-bold inline-flex items-center gap-2">
-              <span>Join as a Food Vendor</span>
-              <span>↗</span>
-            </a>
-          </div>
-          <p class="mt-4 font-label text-xs font-bold text-white/90">
-            Restaurants · Cafes · Bakeries · Hostel Messes
-          </p>
-        </div>
-
-        <div class="md:col-span-5 flex justify-center">
-          <div class="story-reveal story-card-interactive w-56 rounded-[32px] bg-[#13294B] border-4 border-[#0E1E38] p-4 rotate-3 shadow-xl text-left">
-            <div class="flex items-center justify-between text-[10px] font-label text-white/75 mb-2">
-              <span>RePlate</span>
-              <span>Partner</span>
-            </div>
-            <p class="font-display text-xl leading-tight uppercase text-white">SURPLUS<br>TO SOLD.</p>
-            <div class="my-4 rounded-2xl bg-warm-cream border-2 border-forest-green p-4 flex justify-center">
-              <span class="material-symbols-outlined text-5xl text-forest-green">storefront</span>
-            </div>
-            <a href="pages/vendor-dashboard.html" class="block text-center rounded-full bg-lime-green text-forest-green py-2 font-label text-xs font-bold">
-              Open Partner Portal →
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Partnered Restaurants Callout -->
-      <div class="mt-16 pt-12 border-t border-white/20">
-        <h3 class="font-headline font-extrabold text-3xl sm:text-5xl leading-tight">
-          Get Your Food<br>with our<br>
-          <span class="text-forest-green bg-lime-green/90 px-2 rounded-lg inline-block mt-1">partnered Restaurants</span>
-        </h3>
-        <div class="mt-6">
-          <a href="explore.html" class="story-btn rounded-full bg-lime-green text-forest-green border-2 border-forest-green px-6 py-2.5 font-label text-xs font-bold inline-flex items-center gap-2">
-            <span>Find food near me</span>
-            <span>↗</span>
+        <div class="mt-8 flex flex-wrap items-center gap-5">
+          <a href="partner.html" class="inline-flex items-center gap-3 rounded-[33px] bg-[#deff7a] text-[#102b26] px-7 py-4 font-bold text-lg hover:opacity-95 transition-opacity">
+            <span>Join as a Food Vendor</span>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
+
+        <p class="mt-8 font-medium text-lg text-white">
+          Restaurants &middot; Cafes &middot; Bakeries &middot; Hostel Messes
+        </p>
+        <p class="mt-2 font-body text-sm text-white/85">
+          Made for food businesses. Not a customer signup.
+        </p>
+      </div>
+
+      <!-- Vendor Phone Mockup (Figma 35:94) -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-end">
+        <div class="w-[274px] rounded-[44px] bg-[#102b26] border-[3px] border-[#f5f3e9] p-2.5 shadow-2xl">
+          <div class="rounded-[34px] bg-[#365fde] px-5 pt-3 pb-5 flex flex-col justify-between min-h-[385px]">
+            <div>
+              <div class="mx-auto w-[82px] h-[20px] rounded-[10px] bg-[#102b26] mb-4"></div>
+              <p class="font-display text-[18px] text-white leading-none mb-3">RePlate</p>
+              <p class="font-display text-[32px] text-white uppercase leading-[1.04]">
+                SURPLUS<br>TO SOLD.
+              </p>
+              <div class="my-4 flex justify-center">
+                <img src="../assets/images/why/biz-illus.svg" alt="Vendor storefront illustration" class="w-48 h-32 object-contain">
+              </div>
+            </div>
+            <div class="rounded-[17px] bg-[#deff7a] px-4 py-2.5 text-center">
+              <span class="font-bold text-[11px] uppercase tracking-wider text-[#102b26]">REPLATE FOR VENDORS</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- =========================================================
-       FOOTER & APP SHOWCASE
-       ========================================================= -->
-  <footer id="story-footer" class="bg-[#18382B] text-white border-t-2 border-forest-green">
-    <div class="max-w-6xl mx-auto px-4 sm:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+  <footer id="story-footer" class="relative overflow-hidden bg-[#163682] text-white border-t border-white/15">
+    <img src="../assets/images/footer-collage-bg.png" alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 w-full h-full object-cover opacity-35">
+    <div class="pointer-events-none absolute inset-0 bg-[#163682]/80" aria-hidden="true"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
       <div class="md:col-span-4">
         <p class="font-display text-2xl text-white">RePlate</p>
         <p class="mt-2 font-headline font-bold text-base text-lime-green">Good food.<br>A better next chapter.</p>
@@ -492,14 +305,17 @@
           <li><a href="#how-it-works" class="hover:text-lime-green transition-colors">How it works</a></li>
           <li><a href="#why-replate" class="hover:text-lime-green transition-colors">Why choose RePlate?</a></li>
           <li><a href="explore.html" class="hover:text-lime-green transition-colors">Customer Marketplace</a></li>
-          <li><a href="pages/vendor-dashboard.html" class="hover:text-lime-green transition-colors">Vendor Portal</a></li>
+          <li><a href="pages/vendor-dashboard.html" class="hover:text-lime-green transition-colors">Vendor Portal</a>
+          </li>
           <li><a href="pages/admin-overview.html" class="hover:text-lime-green transition-colors">Admin Portal</a></li>
         </ul>
       </div>
 
       <div class="md:col-span-5">
-        <p class="font-label text-[11px] font-extrabold uppercase tracking-wider text-white/60 mb-3">FOR FOOD BUSINESSES</p>
-        <a href="partner.html" class="story-btn rounded-full bg-lime-green text-forest-green border-2 border-forest-green px-6 py-2.5 font-label text-sm font-bold inline-flex items-center gap-2">
+        <p class="font-label text-[11px] font-extrabold uppercase tracking-wider text-white/60 mb-3">FOR FOOD BUSINESSES
+        </p>
+        <a href="partner.html"
+          class="story-btn rounded-full bg-lime-green text-forest-green border-2 border-forest-green px-6 py-2.5 font-label text-sm font-bold inline-flex items-center gap-2">
           <span>Join as a Food Vendor</span>
           <span>↗</span>
         </a>
@@ -525,4 +341,5 @@
   <script src="js/replate-nav.js"></script>
   <script src="../js/landing-story.js"></script>
 </body>
+
 </html>
