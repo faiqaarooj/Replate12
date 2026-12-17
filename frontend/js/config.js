@@ -10,8 +10,11 @@ function resolveDefaultApiOrigin() {
   if (typeof window === "undefined") {
     return "http://localhost:8000";
   }
-  const protocol = window.location.protocol === "https:" ? "https:" : "http:";
   const host = window.location.hostname || "localhost";
+  if (host.endsWith("vercel.app")) {
+    return "https://api-production-708e4d47.up.railway.app";
+  }
+  const protocol = window.location.protocol === "https:" ? "https:" : "http:";
   return `${protocol}//${host}:8000`;
 }
 
