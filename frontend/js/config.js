@@ -12,7 +12,8 @@ function resolveDefaultApiOrigin() {
   }
   const host = window.location.hostname || "localhost";
   if (host.endsWith("vercel.app")) {
-    return "https://api-production-708e4d47.up.railway.app";
+    // Same-origin Vercel Services routing (/api/* and /media/* -> backend service)
+    return "";
   }
   const protocol = window.location.protocol === "https:" ? "https:" : "http:";
   return `${protocol}//${host}:8000`;
